@@ -7,7 +7,7 @@ Besides the obvious Bash and Coreutils, there are a few binaries needed for some
 * `debmirror` - for apt repositories
 * `clamavmirror` - for ClamAV definitions
 
-The script also uses rsync and apache to serve the repositories over rsync (for mirroring) and HTTP (for clients).
+The repos are served over HTTP via Apache, and also over rsync (for mirroring).
 
 ## Manual Steps
 
